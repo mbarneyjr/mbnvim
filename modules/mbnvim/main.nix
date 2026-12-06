@@ -22,7 +22,7 @@
           plugins = cfg.plugins;
           wrapRc = false;
           wrapperArgs = [
-            "--prefix"
+            "--suffix"
             "PATH"
             ":"
             "${pkgs.lib.makeBinPath cfg.extraPackages}"

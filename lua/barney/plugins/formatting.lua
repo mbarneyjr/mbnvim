@@ -22,7 +22,7 @@ conform.setup({
     jsonc = { "biome-check" },
     css = { "biome-check" },
     markdown = { "prettier" },
-    terraform = { "terraform_fmt" },
+    terraform = { "tofu_fmt", "terraform_fmt", stop_after_first = true },
     python = { "black", "usort" },
     nix = { "nixfmt" },
   },

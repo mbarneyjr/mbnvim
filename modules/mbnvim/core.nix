@@ -41,7 +41,6 @@
           harpoon2
         ];
         extraPackages = [
-          pkgs.gcc
           pkgs.ripgrep
           pkgs.fd
           pkgs.curl

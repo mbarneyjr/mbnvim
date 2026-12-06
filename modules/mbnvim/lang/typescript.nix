@@ -9,7 +9,6 @@
         extraPackages = [
           pkgs.typescript-language-server
           pkgs.vscode-js-debug
-          pkgs.biome
         ];
       };
     };
